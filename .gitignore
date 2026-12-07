@@ -1,0 +1,13 @@
+# Data and logs are re-created by running the scripts
+raw/
+raw_archive/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets never belong in git (the password lives in %APPDATA%\postgresql\pgpass.conf)
+.env
+pgpass.conf
